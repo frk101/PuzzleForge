@@ -49,3 +49,27 @@ Join our community of developers creating universal apps.
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
 # PuzzleForge
+
+🧩 Fotoğrafınızı puzzle'a dönüştüren eğlenceli bir mobil uygulama.
+
+## Özellikler
+
+- 📷 Galeriden fotoğraf seçme
+- 🎮 Sürükle-bırak ile puzzle çözme
+- 🎨 Modern ve kullanıcı dostu arayüz
+- 📤 Puzzle'ı paylaşma özelliği
+- 🎉 Başarı animasyonları
+
+## Privacy Policy
+
+Privacy Policy sayfası için: [privacy-policy.html](./privacy-policy.html)
+
+### GitHub Pages'de Yayınlama
+
+1. Repository'yi GitHub'a push edin
+2. Settings > Pages > Source: "main branch" seçin
+3. URL: `https://[kullanıcı-adınız].github.io/[repo-adı]/privacy-policy.html`
+
+Apple Store için bu URL'yi kullanabilirsiniz.
+
+Detaylı bilgi için [PRIVACY_POLICY.md](./PRIVACY_POLICY.md) dosyasına bakın.
